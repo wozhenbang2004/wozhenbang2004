@@ -67,8 +67,8 @@
 | **[pypika](https://github.com/kayak/pypika)** | **[rspamd](https://github.com/rspamd/rspamd)** |
 | **[jackson-core](https://github.com/FasterXML/jackson-core)** | **[rbs](https://github.com/ruby/rbs)** |
 | **[testng](https://github.com/testng-team/testng)** | **[liquidjs](https://github.com/harttle/liquidjs)** |
-| **[icu4x](https://github.com/unicode-org/icu4x)** | **[jline3](https://github.com/jline/jline3)** |
-| **[datafaker](https://github.com/datafaker-net/datafaker)** | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** |
+| **[icu4x](https://github.com/unicode-org/icu4x)** | **[datafaker](https://github.com/datafaker-net/datafaker)** |
+| **[jline3](https://github.com/jline/jline3)** | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** |
 | **[postcss-modules](https://github.com/madyankin/postcss-modules)** | **[handlebars.java](https://github.com/jknack/handlebars.java)** |
 | **[mirascope](https://github.com/Mirascope/mirascope)** | **[babel](https://github.com/python-babel/babel)** |
 | **[TokenHub](https://github.com/astaxie/TokenHub)** | **[www-community](https://github.com/OWASP/www-community)** |
