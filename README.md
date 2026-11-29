@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 89 upstream projects**
+**Contributor to 90 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -76,7 +76,7 @@
 | **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** | **[mina-sshd](https://github.com/apache/mina-sshd)** |
 | **[zstd-jni](https://github.com/luben/zstd-jni)** | **[ccNexus](https://github.com/lich0821/ccNexus)** |
 | **[greenmail](https://github.com/greenmail-mail-test/greenmail)** | **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** |
-| **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** |  |
+| **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** | **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |
 <!-- PR_LIST_END -->
 
 ## 🌱 GitHub Activity
