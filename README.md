@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 100 upstream projects**
+**Contributor to 102 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -39,24 +39,25 @@
 | **[sub2api](https://github.com/Wei-Shaw/sub2api)** | **[Leaflet](https://github.com/Leaflet/Leaflet)** |
 | **[pyenv](https://github.com/pyenv/pyenv)** | **[react-hook-form](https://github.com/react-hook-form/react-hook-form)** |
 | **[Fabric](https://github.com/danielmiessler/Fabric)** | **[swiper](https://github.com/nolimits4web/swiper)** |
-| **[dubbo](https://github.com/apache/dubbo)** | **[marked](https://github.com/markedjs/marked)** |
-| **[solid](https://github.com/solidjs/solid)** | **[koa](https://github.com/koajs/koa)** |
-| **[netty](https://github.com/netty/netty)** | **[immutable-js](https://github.com/immutable-js/immutable-js)** |
-| **[xstate](https://github.com/statelyai/xstate)** | **[postcss](https://github.com/postcss/postcss)** |
-| **[fastmcp](https://github.com/PrefectHQ/fastmcp)** | **[recharts](https://github.com/recharts/recharts)** |
-| **[haystack](https://github.com/deepset-ai/haystack)** | **[incubator-seata](https://github.com/apache/incubator-seata)** |
-| **[gson](https://github.com/google/gson)** | **[fasthttp](https://github.com/valyala/fasthttp)** |
-| **[go-redis](https://github.com/redis/go-redis)** | **[autoprefixer](https://github.com/postcss/autoprefixer)** |
-| **[dotenv](https://github.com/motdotla/dotenv)** | **[mybatis-3](https://github.com/mybatis/mybatis-3)** |
-| **[unocss](https://github.com/unocss/unocss)** | **[runtime](https://github.com/dotnet/runtime)** |
-| **[node-redis](https://github.com/redis/node-redis)** | **[mybatis-plus](https://github.com/baomidou/mybatis-plus)** |
-| **[presto](https://github.com/prestodb/presto)** | **[ioredis](https://github.com/redis/ioredis)** |
-| **[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)** | **[ccstatusline](https://github.com/sirmalloc/ccstatusline)** |
-| **[plantuml](https://github.com/plantuml/plantuml)** | **[AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)** |
-| **[BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet)** | **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** |
-| **[feign](https://github.com/OpenFeign/feign)** | **[sinon](https://github.com/sinonjs/sinon)** |
-| **[mcp-go](https://github.com/mark3labs/mcp-go)** | **[valibot](https://github.com/open-circle/valibot)** |
-| **[shenyu](https://github.com/apache/shenyu)** | **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** |
+| **[dubbo](https://github.com/apache/dubbo)** | **[fiber](https://github.com/gofiber/fiber)** |
+| **[marked](https://github.com/markedjs/marked)** | **[solid](https://github.com/solidjs/solid)** |
+| **[koa](https://github.com/koajs/koa)** | **[netty](https://github.com/netty/netty)** |
+| **[immutable-js](https://github.com/immutable-js/immutable-js)** | **[xstate](https://github.com/statelyai/xstate)** |
+| **[postcss](https://github.com/postcss/postcss)** | **[fastmcp](https://github.com/PrefectHQ/fastmcp)** |
+| **[recharts](https://github.com/recharts/recharts)** | **[haystack](https://github.com/deepset-ai/haystack)** |
+| **[incubator-seata](https://github.com/apache/incubator-seata)** | **[gson](https://github.com/google/gson)** |
+| **[fasthttp](https://github.com/valyala/fasthttp)** | **[go-redis](https://github.com/redis/go-redis)** |
+| **[autoprefixer](https://github.com/postcss/autoprefixer)** | **[dotenv](https://github.com/motdotla/dotenv)** |
+| **[mybatis-3](https://github.com/mybatis/mybatis-3)** | **[unocss](https://github.com/unocss/unocss)** |
+| **[runtime](https://github.com/dotnet/runtime)** | **[node-redis](https://github.com/redis/node-redis)** |
+| **[mybatis-plus](https://github.com/baomidou/mybatis-plus)** | **[presto](https://github.com/prestodb/presto)** |
+| **[ioredis](https://github.com/redis/ioredis)** | **[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)** |
+| **[ccstatusline](https://github.com/sirmalloc/ccstatusline)** | **[plantuml](https://github.com/plantuml/plantuml)** |
+| **[AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)** | **[BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet)** |
+| **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** | **[feign](https://github.com/OpenFeign/feign)** |
+| **[sinon](https://github.com/sinonjs/sinon)** | **[mcp-go](https://github.com/mark3labs/mcp-go)** |
+| **[valibot](https://github.com/open-circle/valibot)** | **[shenyu](https://github.com/apache/shenyu)** |
+| **[beam](https://github.com/apache/beam)** | **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** |
 | **[tabulator](https://github.com/tabulator-tables/tabulator)** | **[ktlint](https://github.com/ktlint/ktlint)** |
 | **[vscode-docs](https://github.com/microsoft/vscode-docs)** | **[iotdb](https://github.com/apache/iotdb)** |
 | **[cvxpy](https://github.com/cvxpy/cvxpy)** | **[robolectric](https://github.com/robolectric/robolectric)** |
