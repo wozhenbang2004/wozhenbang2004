@@ -77,8 +77,8 @@
 | **[icu4x](https://github.com/unicode-org/icu4x)** | **[datafaker](https://github.com/datafaker-net/datafaker)** |
 | **[jline3](https://github.com/jline/jline3)** | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** |
 | **[postcss-modules](https://github.com/madyankin/postcss-modules)** | **[handlebars.java](https://github.com/jknack/handlebars.java)** |
-| **[mirascope](https://github.com/Mirascope/mirascope)** | **[TokenHub](https://github.com/astaxie/TokenHub)** |
-| **[babel](https://github.com/python-babel/babel)** | **[www-community](https://github.com/OWASP/www-community)** |
+| **[mirascope](https://github.com/Mirascope/mirascope)** | **[babel](https://github.com/python-babel/babel)** |
+| **[TokenHub](https://github.com/astaxie/TokenHub)** | **[www-community](https://github.com/OWASP/www-community)** |
 | **[postcss-nested](https://github.com/postcss/postcss-nested)** | **[pebble](https://github.com/PebbleTemplates/pebble)** |
 | **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** | **[mina-sshd](https://github.com/apache/mina-sshd)** |
 | **[zstd-jni](https://github.com/luben/zstd-jni)** | **[ccNexus](https://github.com/lich0821/ccNexus)** |
