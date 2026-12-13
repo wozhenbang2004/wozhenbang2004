@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 106 upstream projects**
+**Contributor to 108 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -53,8 +53,9 @@
 | **[node-redis](https://github.com/redis/node-redis)** | **[mybatis-plus](https://github.com/baomidou/mybatis-plus)** |
 | **[presto](https://github.com/prestodb/presto)** | **[ioredis](https://github.com/redis/ioredis)** |
 | **[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)** | **[ccstatusline](https://github.com/sirmalloc/ccstatusline)** |
-| **[plantuml](https://github.com/plantuml/plantuml)** | **[AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)** |
-| **[BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet)** | **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** |
+| **[browserslist](https://github.com/browserslist/browserslist)** | **[plantuml](https://github.com/plantuml/plantuml)** |
+| **[AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)** | **[BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet)** |
+| **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** | **[grammars-v4](https://github.com/antlr/grammars-v4)** |
 | **[feign](https://github.com/OpenFeign/feign)** | **[sinon](https://github.com/sinonjs/sinon)** |
 | **[mcp-go](https://github.com/mark3labs/mcp-go)** | **[valibot](https://github.com/open-circle/valibot)** |
 | **[shenyu](https://github.com/apache/shenyu)** | **[beam](https://github.com/apache/beam)** |
