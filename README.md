@@ -43,7 +43,7 @@
 | **[marked](https://github.com/markedjs/marked)** | **[solid](https://github.com/solidjs/solid)** |
 | **[koa](https://github.com/koajs/koa)** | **[netty](https://github.com/netty/netty)** |
 | **[immutable-js](https://github.com/immutable-js/immutable-js)** | **[xstate](https://github.com/statelyai/xstate)** |
-| **[postcss](https://github.com/postcss/postcss)** | **[fastmcp](https://github.com/PrefectHQ/fastmcp)** |
+| **[fastmcp](https://github.com/PrefectHQ/fastmcp)** | **[postcss](https://github.com/postcss/postcss)** |
 | **[recharts](https://github.com/recharts/recharts)** | **[haystack](https://github.com/deepset-ai/haystack)** |
 | **[incubator-seata](https://github.com/apache/incubator-seata)** | **[cli](https://github.com/urfave/cli)** |
 | **[gson](https://github.com/google/gson)** | **[fasthttp](https://github.com/valyala/fasthttp)** |
