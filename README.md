@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 108 upstream projects**
+**Contributor to 110 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -42,11 +42,12 @@
 | **[dubbo](https://github.com/apache/dubbo)** | **[fiber](https://github.com/gofiber/fiber)** |
 | **[marked](https://github.com/markedjs/marked)** | **[solid](https://github.com/solidjs/solid)** |
 | **[koa](https://github.com/koajs/koa)** | **[netty](https://github.com/netty/netty)** |
-| **[immutable-js](https://github.com/immutable-js/immutable-js)** | **[xstate](https://github.com/statelyai/xstate)** |
-| **[fastmcp](https://github.com/PrefectHQ/fastmcp)** | **[postcss](https://github.com/postcss/postcss)** |
-| **[recharts](https://github.com/recharts/recharts)** | **[haystack](https://github.com/deepset-ai/haystack)** |
-| **[incubator-seata](https://github.com/apache/incubator-seata)** | **[cli](https://github.com/urfave/cli)** |
-| **[gson](https://github.com/google/gson)** | **[fasthttp](https://github.com/valyala/fasthttp)** |
+| **[remix](https://github.com/remix-run/remix)** | **[immutable-js](https://github.com/immutable-js/immutable-js)** |
+| **[xstate](https://github.com/statelyai/xstate)** | **[fastmcp](https://github.com/PrefectHQ/fastmcp)** |
+| **[postcss](https://github.com/postcss/postcss)** | **[recharts](https://github.com/recharts/recharts)** |
+| **[haystack](https://github.com/deepset-ai/haystack)** | **[incubator-seata](https://github.com/apache/incubator-seata)** |
+| **[cli](https://github.com/urfave/cli)** | **[gson](https://github.com/google/gson)** |
+| **[lexical](https://github.com/meta/lexical)** | **[fasthttp](https://github.com/valyala/fasthttp)** |
 | **[go-redis](https://github.com/redis/go-redis)** | **[autoprefixer](https://github.com/postcss/autoprefixer)** |
 | **[dotenv](https://github.com/motdotla/dotenv)** | **[mybatis-3](https://github.com/mybatis/mybatis-3)** |
 | **[unocss](https://github.com/unocss/unocss)** | **[runtime](https://github.com/dotnet/runtime)** |
