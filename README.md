@@ -37,8 +37,8 @@
 | **[Chart.js](https://github.com/chartjs/Chart.js)** | **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** |
 | **[guava](https://github.com/google/guava)** | **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** |
 | **[sub2api](https://github.com/Wei-Shaw/sub2api)** | **[Leaflet](https://github.com/Leaflet/Leaflet)** |
-| **[pyenv](https://github.com/pyenv/pyenv)** | **[react-hook-form](https://github.com/react-hook-form/react-hook-form)** |
-| **[Fabric](https://github.com/danielmiessler/Fabric)** | **[swiper](https://github.com/nolimits4web/swiper)** |
+| **[pyenv](https://github.com/pyenv/pyenv)** | **[Fabric](https://github.com/danielmiessler/Fabric)** |
+| **[react-hook-form](https://github.com/react-hook-form/react-hook-form)** | **[swiper](https://github.com/nolimits4web/swiper)** |
 | **[dubbo](https://github.com/apache/dubbo)** | **[fiber](https://github.com/gofiber/fiber)** |
 | **[marked](https://github.com/markedjs/marked)** | **[solid](https://github.com/solidjs/solid)** |
 | **[koa](https://github.com/koajs/koa)** | **[netty](https://github.com/netty/netty)** |
