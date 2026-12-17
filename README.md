@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 115 upstream projects**
+**Contributor to 116 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -87,9 +87,9 @@
 | **[markdown-it-py](https://github.com/executablebooks/markdown-it-py)** | **[postcss-nested](https://github.com/postcss/postcss-nested)** |
 | **[pebble](https://github.com/PebbleTemplates/pebble)** | **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** |
 | **[mina-sshd](https://github.com/apache/mina-sshd)** | **[zstd-jni](https://github.com/luben/zstd-jni)** |
-| **[ccNexus](https://github.com/lich0821/ccNexus)** | **[greenmail](https://github.com/greenmail-mail-test/greenmail)** |
-| **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** | **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** |
-| **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |  |
+| **[servicetalk](https://github.com/apple/servicetalk)** | **[ccNexus](https://github.com/lich0821/ccNexus)** |
+| **[greenmail](https://github.com/greenmail-mail-test/greenmail)** | **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** |
+| **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** | **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |
 <!-- PR_LIST_END -->
 
 ## 🌱 GitHub Activity
