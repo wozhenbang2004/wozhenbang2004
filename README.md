@@ -71,8 +71,8 @@
 | **[h2database](https://github.com/h2database/h2database)** | **[gptme](https://github.com/gptme/gptme)** |
 | **[dora](https://github.com/dora-rs/dora)** | **[RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap)** |
 | **[jackson-databind](https://github.com/FasterXML/jackson-databind)** | **[libarchive](https://github.com/libarchive/libarchive)** |
-| **[icu](https://github.com/unicode-org/icu)** | **[coveragepy](https://github.com/coveragepy/coveragepy)** |
-| **[tlaplus](https://github.com/tlaplus/tlaplus)** | **[OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)** |
+| **[icu](https://github.com/unicode-org/icu)** | **[tlaplus](https://github.com/tlaplus/tlaplus)** |
+| **[coveragepy](https://github.com/coveragepy/coveragepy)** | **[OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)** |
 | **[sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)** | **[spark-operator](https://github.com/kubeflow/spark-operator)** |
 | **[kombu](https://github.com/celery/kombu)** | **[pypika](https://github.com/kayak/pypika)** |
 | **[pflag](https://github.com/spf13/pflag)** | **[jgrapht](https://github.com/jgrapht/jgrapht)** |
