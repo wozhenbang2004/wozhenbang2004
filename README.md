@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 118 upstream projects**
+**Contributor to 120 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -44,7 +44,8 @@
 | **[koa](https://github.com/koajs/koa)** | **[netty](https://github.com/netty/netty)** |
 | **[remix](https://github.com/remix-run/remix)** | **[immutable-js](https://github.com/immutable-js/immutable-js)** |
 | **[xstate](https://github.com/statelyai/xstate)** | **[fastmcp](https://github.com/PrefectHQ/fastmcp)** |
-| **[postcss](https://github.com/postcss/postcss)** | **[recharts](https://github.com/recharts/recharts)** |
+| **[postcss](https://github.com/postcss/postcss)** | **[immer](https://github.com/immerjs/immer)** |
+| **[mobx](https://github.com/mobxjs/mobx)** | **[recharts](https://github.com/recharts/recharts)** |
 | **[haystack](https://github.com/deepset-ai/haystack)** | **[incubator-seata](https://github.com/apache/incubator-seata)** |
 | **[cli](https://github.com/urfave/cli)** | **[gson](https://github.com/google/gson)** |
 | **[lexical](https://github.com/meta/lexical)** | **[fasthttp](https://github.com/valyala/fasthttp)** |
@@ -65,7 +66,7 @@
 | **[PyGithub](https://github.com/PyGithub/PyGithub)** | **[ktlint](https://github.com/ktlint/ktlint)** |
 | **[vscode-docs](https://github.com/microsoft/vscode-docs)** | **[iotdb](https://github.com/apache/iotdb)** |
 | **[cvxpy](https://github.com/cvxpy/cvxpy)** | **[robolectric](https://github.com/robolectric/robolectric)** |
-| **[axonhub](https://github.com/looplj/axonhub)** | **[pmd](https://github.com/pmd/pmd)** |
+| **[pmd](https://github.com/pmd/pmd)** | **[axonhub](https://github.com/looplj/axonhub)** |
 | **[maven](https://github.com/apache/maven)** | **[typeshed](https://github.com/python/typeshed)** |
 | **[chroma](https://github.com/alecthomas/chroma)** | **[Crow](https://github.com/CrowCpp/Crow)** |
 | **[h2database](https://github.com/h2database/h2database)** | **[gptme](https://github.com/gptme/gptme)** |
