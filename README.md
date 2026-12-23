@@ -66,7 +66,7 @@
 | **[PyGithub](https://github.com/PyGithub/PyGithub)** | **[ktlint](https://github.com/ktlint/ktlint)** |
 | **[vscode-docs](https://github.com/microsoft/vscode-docs)** | **[iotdb](https://github.com/apache/iotdb)** |
 | **[cvxpy](https://github.com/cvxpy/cvxpy)** | **[robolectric](https://github.com/robolectric/robolectric)** |
-| **[pmd](https://github.com/pmd/pmd)** | **[axonhub](https://github.com/looplj/axonhub)** |
+| **[axonhub](https://github.com/looplj/axonhub)** | **[pmd](https://github.com/pmd/pmd)** |
 | **[maven](https://github.com/apache/maven)** | **[typeshed](https://github.com/python/typeshed)** |
 | **[chroma](https://github.com/alecthomas/chroma)** | **[Crow](https://github.com/CrowCpp/Crow)** |
 | **[h2database](https://github.com/h2database/h2database)** | **[gptme](https://github.com/gptme/gptme)** |
