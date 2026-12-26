@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 120 upstream projects**
+**Contributor to 121 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -78,20 +78,21 @@
 | **[kombu](https://github.com/celery/kombu)** | **[pypika](https://github.com/kayak/pypika)** |
 | **[pflag](https://github.com/spf13/pflag)** | **[jgrapht](https://github.com/jgrapht/jgrapht)** |
 | **[rspamd](https://github.com/rspamd/rspamd)** | **[jackson-core](https://github.com/FasterXML/jackson-core)** |
-| **[rbs](https://github.com/ruby/rbs)** | **[testng](https://github.com/testng-team/testng)** |
-| **[holidays](https://github.com/vacanza/holidays)** | **[jcommander](https://github.com/cbeust/jcommander)** |
-| **[liquidjs](https://github.com/harttle/liquidjs)** | **[icu4x](https://github.com/unicode-org/icu4x)** |
-| **[datafaker](https://github.com/datafaker-net/datafaker)** | **[jline3](https://github.com/jline/jline3)** |
-| **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** | **[postcss-modules](https://github.com/madyankin/postcss-modules)** |
-| **[handlebars.java](https://github.com/jknack/handlebars.java)** | **[mirascope](https://github.com/Mirascope/mirascope)** |
-| **[ebean](https://github.com/ebean-orm/ebean)** | **[TokenHub](https://github.com/astaxie/TokenHub)** |
-| **[babel](https://github.com/python-babel/babel)** | **[www-community](https://github.com/OWASP/www-community)** |
-| **[markdown-it-py](https://github.com/executablebooks/markdown-it-py)** | **[postcss-nested](https://github.com/postcss/postcss-nested)** |
-| **[pebble](https://github.com/PebbleTemplates/pebble)** | **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** |
-| **[mina-sshd](https://github.com/apache/mina-sshd)** | **[zstd-jni](https://github.com/luben/zstd-jni)** |
-| **[servicetalk](https://github.com/apple/servicetalk)** | **[ccNexus](https://github.com/lich0821/ccNexus)** |
-| **[greenmail](https://github.com/greenmail-mail-test/greenmail)** | **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** |
-| **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** | **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |
+| **[pygments](https://github.com/pygments/pygments)** | **[rbs](https://github.com/ruby/rbs)** |
+| **[testng](https://github.com/testng-team/testng)** | **[holidays](https://github.com/vacanza/holidays)** |
+| **[jcommander](https://github.com/cbeust/jcommander)** | **[liquidjs](https://github.com/harttle/liquidjs)** |
+| **[icu4x](https://github.com/unicode-org/icu4x)** | **[datafaker](https://github.com/datafaker-net/datafaker)** |
+| **[jline3](https://github.com/jline/jline3)** | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** |
+| **[postcss-modules](https://github.com/madyankin/postcss-modules)** | **[handlebars.java](https://github.com/jknack/handlebars.java)** |
+| **[mirascope](https://github.com/Mirascope/mirascope)** | **[ebean](https://github.com/ebean-orm/ebean)** |
+| **[TokenHub](https://github.com/astaxie/TokenHub)** | **[babel](https://github.com/python-babel/babel)** |
+| **[www-community](https://github.com/OWASP/www-community)** | **[markdown-it-py](https://github.com/executablebooks/markdown-it-py)** |
+| **[postcss-nested](https://github.com/postcss/postcss-nested)** | **[pebble](https://github.com/PebbleTemplates/pebble)** |
+| **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** | **[mina-sshd](https://github.com/apache/mina-sshd)** |
+| **[zstd-jni](https://github.com/luben/zstd-jni)** | **[servicetalk](https://github.com/apple/servicetalk)** |
+| **[ccNexus](https://github.com/lich0821/ccNexus)** | **[greenmail](https://github.com/greenmail-mail-test/greenmail)** |
+| **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** | **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** |
+| **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |  |
 <!-- PR_LIST_END -->
 
 ## 🌱 GitHub Activity
