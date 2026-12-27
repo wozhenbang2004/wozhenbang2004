@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 121 upstream projects**
+**Contributor to 122 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -60,39 +60,39 @@
 | **[AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs)** | **[BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet)** |
 | **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** | **[grammars-v4](https://github.com/antlr/grammars-v4)** |
 | **[feign](https://github.com/OpenFeign/feign)** | **[sinon](https://github.com/sinonjs/sinon)** |
-| **[mcp-go](https://github.com/mark3labs/mcp-go)** | **[valibot](https://github.com/open-circle/valibot)** |
-| **[shenyu](https://github.com/apache/shenyu)** | **[beam](https://github.com/apache/beam)** |
-| **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** | **[tabulator](https://github.com/tabulator-tables/tabulator)** |
-| **[PyGithub](https://github.com/PyGithub/PyGithub)** | **[ktlint](https://github.com/ktlint/ktlint)** |
-| **[vscode-docs](https://github.com/microsoft/vscode-docs)** | **[iotdb](https://github.com/apache/iotdb)** |
-| **[cvxpy](https://github.com/cvxpy/cvxpy)** | **[robolectric](https://github.com/robolectric/robolectric)** |
-| **[axonhub](https://github.com/looplj/axonhub)** | **[pmd](https://github.com/pmd/pmd)** |
-| **[maven](https://github.com/apache/maven)** | **[typeshed](https://github.com/python/typeshed)** |
-| **[chroma](https://github.com/alecthomas/chroma)** | **[Crow](https://github.com/CrowCpp/Crow)** |
-| **[h2database](https://github.com/h2database/h2database)** | **[gptme](https://github.com/gptme/gptme)** |
-| **[dora](https://github.com/dora-rs/dora)** | **[RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap)** |
-| **[jackson-databind](https://github.com/FasterXML/jackson-databind)** | **[libarchive](https://github.com/libarchive/libarchive)** |
-| **[icu](https://github.com/unicode-org/icu)** | **[tlaplus](https://github.com/tlaplus/tlaplus)** |
-| **[coveragepy](https://github.com/coveragepy/coveragepy)** | **[OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)** |
-| **[sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)** | **[spark-operator](https://github.com/kubeflow/spark-operator)** |
-| **[kombu](https://github.com/celery/kombu)** | **[pypika](https://github.com/kayak/pypika)** |
-| **[pflag](https://github.com/spf13/pflag)** | **[jgrapht](https://github.com/jgrapht/jgrapht)** |
-| **[rspamd](https://github.com/rspamd/rspamd)** | **[jackson-core](https://github.com/FasterXML/jackson-core)** |
-| **[pygments](https://github.com/pygments/pygments)** | **[rbs](https://github.com/ruby/rbs)** |
-| **[testng](https://github.com/testng-team/testng)** | **[holidays](https://github.com/vacanza/holidays)** |
-| **[jcommander](https://github.com/cbeust/jcommander)** | **[liquidjs](https://github.com/harttle/liquidjs)** |
-| **[icu4x](https://github.com/unicode-org/icu4x)** | **[datafaker](https://github.com/datafaker-net/datafaker)** |
-| **[jline3](https://github.com/jline/jline3)** | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** |
-| **[postcss-modules](https://github.com/madyankin/postcss-modules)** | **[handlebars.java](https://github.com/jknack/handlebars.java)** |
-| **[mirascope](https://github.com/Mirascope/mirascope)** | **[ebean](https://github.com/ebean-orm/ebean)** |
-| **[TokenHub](https://github.com/astaxie/TokenHub)** | **[babel](https://github.com/python-babel/babel)** |
-| **[www-community](https://github.com/OWASP/www-community)** | **[markdown-it-py](https://github.com/executablebooks/markdown-it-py)** |
-| **[postcss-nested](https://github.com/postcss/postcss-nested)** | **[pebble](https://github.com/PebbleTemplates/pebble)** |
-| **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** | **[mina-sshd](https://github.com/apache/mina-sshd)** |
-| **[zstd-jni](https://github.com/luben/zstd-jni)** | **[servicetalk](https://github.com/apple/servicetalk)** |
-| **[ccNexus](https://github.com/lich0821/ccNexus)** | **[greenmail](https://github.com/greenmail-mail-test/greenmail)** |
-| **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** | **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** |
-| **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |  |
+| **[mcp-go](https://github.com/mark3labs/mcp-go)** | **[go-sqlite3](https://github.com/mattn/go-sqlite3)** |
+| **[valibot](https://github.com/open-circle/valibot)** | **[shenyu](https://github.com/apache/shenyu)** |
+| **[beam](https://github.com/apache/beam)** | **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** |
+| **[tabulator](https://github.com/tabulator-tables/tabulator)** | **[PyGithub](https://github.com/PyGithub/PyGithub)** |
+| **[ktlint](https://github.com/ktlint/ktlint)** | **[vscode-docs](https://github.com/microsoft/vscode-docs)** |
+| **[iotdb](https://github.com/apache/iotdb)** | **[cvxpy](https://github.com/cvxpy/cvxpy)** |
+| **[robolectric](https://github.com/robolectric/robolectric)** | **[axonhub](https://github.com/looplj/axonhub)** |
+| **[pmd](https://github.com/pmd/pmd)** | **[maven](https://github.com/apache/maven)** |
+| **[typeshed](https://github.com/python/typeshed)** | **[chroma](https://github.com/alecthomas/chroma)** |
+| **[Crow](https://github.com/CrowCpp/Crow)** | **[h2database](https://github.com/h2database/h2database)** |
+| **[gptme](https://github.com/gptme/gptme)** | **[dora](https://github.com/dora-rs/dora)** |
+| **[RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap)** | **[jackson-databind](https://github.com/FasterXML/jackson-databind)** |
+| **[libarchive](https://github.com/libarchive/libarchive)** | **[icu](https://github.com/unicode-org/icu)** |
+| **[tlaplus](https://github.com/tlaplus/tlaplus)** | **[coveragepy](https://github.com/coveragepy/coveragepy)** |
+| **[OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)** | **[sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)** |
+| **[spark-operator](https://github.com/kubeflow/spark-operator)** | **[kombu](https://github.com/celery/kombu)** |
+| **[pypika](https://github.com/kayak/pypika)** | **[pflag](https://github.com/spf13/pflag)** |
+| **[jgrapht](https://github.com/jgrapht/jgrapht)** | **[rspamd](https://github.com/rspamd/rspamd)** |
+| **[jackson-core](https://github.com/FasterXML/jackson-core)** | **[pygments](https://github.com/pygments/pygments)** |
+| **[rbs](https://github.com/ruby/rbs)** | **[testng](https://github.com/testng-team/testng)** |
+| **[holidays](https://github.com/vacanza/holidays)** | **[jcommander](https://github.com/cbeust/jcommander)** |
+| **[liquidjs](https://github.com/harttle/liquidjs)** | **[icu4x](https://github.com/unicode-org/icu4x)** |
+| **[datafaker](https://github.com/datafaker-net/datafaker)** | **[jline3](https://github.com/jline/jline3)** |
+| **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** | **[postcss-modules](https://github.com/madyankin/postcss-modules)** |
+| **[handlebars.java](https://github.com/jknack/handlebars.java)** | **[mirascope](https://github.com/Mirascope/mirascope)** |
+| **[ebean](https://github.com/ebean-orm/ebean)** | **[TokenHub](https://github.com/astaxie/TokenHub)** |
+| **[babel](https://github.com/python-babel/babel)** | **[www-community](https://github.com/OWASP/www-community)** |
+| **[markdown-it-py](https://github.com/executablebooks/markdown-it-py)** | **[postcss-nested](https://github.com/postcss/postcss-nested)** |
+| **[pebble](https://github.com/PebbleTemplates/pebble)** | **[flake8-bugbear](https://github.com/PyCQA/flake8-bugbear)** |
+| **[mina-sshd](https://github.com/apache/mina-sshd)** | **[zstd-jni](https://github.com/luben/zstd-jni)** |
+| **[servicetalk](https://github.com/apple/servicetalk)** | **[ccNexus](https://github.com/lich0821/ccNexus)** |
+| **[greenmail](https://github.com/greenmail-mail-test/greenmail)** | **[jackson-dataformats-text](https://github.com/FasterXML/jackson-dataformats-text)** |
+| **[postcss-selector-parser](https://github.com/postcss/postcss-selector-parser)** | **[shenyu-dashboard](https://github.com/apache/shenyu-dashboard)** |
 <!-- PR_LIST_END -->
 
 ## 🌱 GitHub Activity
