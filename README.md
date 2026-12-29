@@ -79,8 +79,8 @@
 | **[pypika](https://github.com/kayak/pypika)** | **[pflag](https://github.com/spf13/pflag)** |
 | **[jgrapht](https://github.com/jgrapht/jgrapht)** | **[rspamd](https://github.com/rspamd/rspamd)** |
 | **[jackson-core](https://github.com/FasterXML/jackson-core)** | **[pygments](https://github.com/pygments/pygments)** |
-| **[rbs](https://github.com/ruby/rbs)** | **[testng](https://github.com/testng-team/testng)** |
-| **[holidays](https://github.com/vacanza/holidays)** | **[jcommander](https://github.com/cbeust/jcommander)** |
+| **[rbs](https://github.com/ruby/rbs)** | **[holidays](https://github.com/vacanza/holidays)** |
+| **[testng](https://github.com/testng-team/testng)** | **[jcommander](https://github.com/cbeust/jcommander)** |
 | **[liquidjs](https://github.com/harttle/liquidjs)** | **[icu4x](https://github.com/unicode-org/icu4x)** |
 | **[datafaker](https://github.com/datafaker-net/datafaker)** | **[jline3](https://github.com/jline/jline3)** |
 | **[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)** | **[postcss-modules](https://github.com/madyankin/postcss-modules)** |
