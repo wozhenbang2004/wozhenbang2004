@@ -24,7 +24,7 @@
 ## 🌍 Open Source Contributor
 
 <!-- PR_SUMMARY_START -->
-**Contributor to 123 upstream projects**
+**Contributor to 125 upstream projects**
 <!-- PR_SUMMARY_END -->
 
 <!-- PR_LIST_START -->
@@ -61,17 +61,18 @@
 | **[redux-toolkit](https://github.com/reduxjs/redux-toolkit)** | **[grammars-v4](https://github.com/antlr/grammars-v4)** |
 | **[feign](https://github.com/OpenFeign/feign)** | **[sinon](https://github.com/sinonjs/sinon)** |
 | **[mcp-go](https://github.com/mark3labs/mcp-go)** | **[go-sqlite3](https://github.com/mattn/go-sqlite3)** |
-| **[valibot](https://github.com/open-circle/valibot)** | **[shenyu](https://github.com/apache/shenyu)** |
-| **[beam](https://github.com/apache/beam)** | **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** |
-| **[tabulator](https://github.com/tabulator-tables/tabulator)** | **[PyGithub](https://github.com/PyGithub/PyGithub)** |
-| **[ktlint](https://github.com/ktlint/ktlint)** | **[vscode-docs](https://github.com/microsoft/vscode-docs)** |
-| **[cvxpy](https://github.com/cvxpy/cvxpy)** | **[iotdb](https://github.com/apache/iotdb)** |
-| **[robolectric](https://github.com/robolectric/robolectric)** | **[axonhub](https://github.com/looplj/axonhub)** |
-| **[pmd](https://github.com/pmd/pmd)** | **[maven](https://github.com/apache/maven)** |
-| **[typeshed](https://github.com/python/typeshed)** | **[chroma](https://github.com/alecthomas/chroma)** |
-| **[Crow](https://github.com/CrowCpp/Crow)** | **[h2database](https://github.com/h2database/h2database)** |
-| **[gptme](https://github.com/gptme/gptme)** | **[dora](https://github.com/dora-rs/dora)** |
-| **[RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap)** | **[jackson-databind](https://github.com/FasterXML/jackson-databind)** |
+| **[valibot](https://github.com/open-circle/valibot)** | **[bubbles](https://github.com/charmbracelet/bubbles)** |
+| **[shenyu](https://github.com/apache/shenyu)** | **[beam](https://github.com/apache/beam)** |
+| **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** | **[tabulator](https://github.com/tabulator-tables/tabulator)** |
+| **[PyGithub](https://github.com/PyGithub/PyGithub)** | **[ktlint](https://github.com/ktlint/ktlint)** |
+| **[vscode-docs](https://github.com/microsoft/vscode-docs)** | **[cvxpy](https://github.com/cvxpy/cvxpy)** |
+| **[iotdb](https://github.com/apache/iotdb)** | **[robolectric](https://github.com/robolectric/robolectric)** |
+| **[axonhub](https://github.com/looplj/axonhub)** | **[pmd](https://github.com/pmd/pmd)** |
+| **[maven](https://github.com/apache/maven)** | **[typeshed](https://github.com/python/typeshed)** |
+| **[chroma](https://github.com/alecthomas/chroma)** | **[Crow](https://github.com/CrowCpp/Crow)** |
+| **[h2database](https://github.com/h2database/h2database)** | **[gptme](https://github.com/gptme/gptme)** |
+| **[dora](https://github.com/dora-rs/dora)** | **[RoaringBitmap](https://github.com/RoaringBitmap/RoaringBitmap)** |
+| **[parse5](https://github.com/inikulin/parse5)** | **[jackson-databind](https://github.com/FasterXML/jackson-databind)** |
 | **[libarchive](https://github.com/libarchive/libarchive)** | **[icu](https://github.com/unicode-org/icu)** |
 | **[tlaplus](https://github.com/tlaplus/tlaplus)** | **[OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD)** |
 | **[coveragepy](https://github.com/coveragepy/coveragepy)** | **[sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)** |
